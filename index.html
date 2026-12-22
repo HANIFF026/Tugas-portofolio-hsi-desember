@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Hanif — HNFF | Developer & Santri Pembelajar</title>
+    <meta
+      name="description"
+      content="Portofolio Hanif (HNFF) — Web Developer & Santri Pembelajar. Kumpulan proyek IT, Diniyyah, Bahasa Inggris, dan dokumentasi keseharian."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- PRELOADER -->
+    <div id="hnff-preloader" class="hnff-preloader" role="status" aria-live="polite">
+      <div class="hnff-cyber-stage">
+        <div class="hnff-gyro gyro-outer"></div>
+        <div class="hnff-gyro gyro-mid"></div>
+        <div class="hnff-gyro gyro-inner"></div>
+        <span class="hnff-logo-text">HNFF</span>
+      </div>
+      <div class="hnff-loader-hud">
+        <p class="hnff-loading-sub">Menginisialisasi Cosmic Liquid UI...</p>
+        <div class="hnff-progress-track">
+          <div class="hnff-progress-fill" id="hnffLoaderBar"></div>
+        </div>
+        <span class="hnff-progress-pct" id="hnffLoaderPct">0%</span>
+      </div>
+    </div>
+
+    <!-- BACKGROUND -->
+    <div class="liquid-bg-stage" aria-hidden="true">
+      <div class="bg-orb orb-1"></div>
+      <div class="bg-orb orb-2"></div>
+      <div class="bg-orb orb-3"></div>
+      <div class="liquid-grid"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar-wrap">
+      <nav class="navbar-glass" aria-label="Navigasi Utama">
+        <a href="#beranda" class="nav-brand">
+          <span class="logo-badge">HNFF</span>
+          <span class="brand-title">Portofolio</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#beranda" class="active">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#diniyyah">Diniyyah</a></li>
+          <li><a href="#it">IT</a></li>
+          <li><a href="#bahasa-inggris">Bhs Inggris</a></li>
+          <li><a href="#kebiasaanku">Kebiasaan</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="cmd-trigger-btn"
+            id="cmdTriggerBtn"
+            aria-label="Buka Command Palette"
+            title="Command Palette (Ctrl+K)"
+          >
+            <i class="fa fa-search"></i>
+            <span class="cmd-hint">Ctrl+K</span>
+          </button>
+          <button id="theme-toggle" type="button" class="theme-btn" aria-label="Ganti Tema">
+            <i class="fa fa-sun"></i>
+          </button>
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+          >
+            <i class="fa fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <main class="container-main">
+      <!-- BERANDA -->
+      <section id="beranda" class="hero-section reveal">
+        <div class="hero-card liquid-surface tilt-3d">
+          <div class="liquid-specular"></div>
+          <div class="hero-text-col">
+            <span class="badge-pill">
+              <i class="fa fa-bolt"></i> Portofolio 2026 • iOS Liquid 3D Edition
+            </span>
+            <h1 class="hero-title">
+              Halo, Saya <span class="text-gradient">Hanif!</span>
+              <br />Selamat datang di ruang karya saya.
+            </h1>
+            <p class="hero-desc">
+              Membangun pengalaman web modern dengan struktur semantik, performa cepat, interaksi 3D halus ala iOS, dan estetika Liquid Glass berpresisi tinggi.
+            </p>
+            <div class="hero-actions">
+              <a href="#it" class="btn-primary">
+                Lihat Proyek IT <i class="fa fa-arrow-right"></i>
+              </a>
+              <button type="button" class="btn-secondary" id="openCmdFromHero">
+                <i class="fa fa-terminal"></i> Perintah Cepat (Ctrl+K)
+              </button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <strong data-count="8">0</strong>
+                <span>Proyek IT</span>
+              </div>
+              <div class="stat-item">
+                <strong data-count="3">0</strong>
+                <span>Kitab Diniyyah</span>
+              </div>
+              <div class="stat-item">
+                <strong data-count="8">0</strong>
+                <span>Tugas English</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-image-col">
+            <div class="avatar-3d-frame">
+              <img
+                src="img/foto haniff.jpeg"
+                alt="Foto Hanif"
+                class="hero-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+              />
+              <div class="avatar-fallback" style="display:none;">HNFF</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE TECH STACK -->
+      <div class="marquee-strip" aria-label="Teknologi yang digunakan">
+        <div class="marquee-track">
+          <span><i class="fab fa-html5"></i> HTML5 Semantik</span>
+          <span><i class="fab fa-css3-alt"></i> CSS3 & Liquid Glass</span>
+          <span><i class="fab fa-js"></i> JavaScript ES6+</span>
+          <span><i class="fab fa-react"></i> React JS</span>
+          <span><i class="fab fa-git-alt"></i> Git</span>
+          <span><i class="fab fa-github"></i> GitHub Pages</span>
+          <span><i class="fa fa-terminal"></i> Terminal CLI</span>
+          <span><i class="fa fa-cube"></i> 3D UI Design</span>
+          <span><i class="fab fa-html5"></i> HTML5 Semantik</span>
+          <span><i class="fab fa-css3-alt"></i> CSS3 & Liquid Glass</span>
+          <span><i class="fab fa-js"></i> JavaScript ES6+</span>
+          <span><i class="fab fa-react"></i> React JS</span>
+          <span><i class="fab fa-git-alt"></i> Git</span>
+          <span><i class="fab fa-github"></i> GitHub Pages</span>
+          <span><i class="fa fa-terminal"></i> Terminal CLI</span>
+          <span><i class="fa fa-cube"></i> 3D UI Design</span>
+        </div>
+      </div>
+
+      <!-- TENTANG + TERMINAL -->
+      <section id="tentang" class="section-block reveal">
+        <div class="section-header">
+          <span class="badge-pill">Tentang Saya</span>
+          <h2 class="section-title">Developer & Santri Pembelajar</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Profil Singkat</span>
+            <h3>Hello, namaku Hanif</h3>
+            <p>
+              Saya seorang web developer yang antusias mengeksplorasi tampilan antarmuka dinamis, interaktif, responsif, dan terstruktur dengan baik.
+            </p>
+            <div class="status-pill"><span class="status-dot"></span> Terbuka untuk belajar & kolaborasi</div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Fokus Utama</span>
+            <h3>Tech Stack & Skill</h3>
+            <div class="skill-chips">
+              <span>HTML5 & CSS3</span>
+              <span>JavaScript</span>
+              <span>React JS</span>
+              <span>Git & GitHub</span>
+              <span>Responsive UI</span>
+              <span>3D CSS Motion</span>
+            </div>
+          </article>
+
+          <article class="glass-card terminal-card">
+            <div class="terminal-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">hanif@hnff:~</span>
+            </div>
+            <div class="terminal-body" id="terminalOutput">
+              <p class="term-muted">Ketik <code>help</code> untuk melihat daftar perintah.</p>
+            </div>
+            <form class="terminal-input-row" id="terminalForm" autocomplete="off">
+              <span class="term-prompt">$</span>
+              <input
+                type="text"
+                id="terminalInput"
+                placeholder="ketik perintah..."
+                aria-label="Input terminal interaktif"
+              />
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <!-- DINIYYAH -->
+      <section id="diniyyah" class="section-block reveal">
+        <div class="section-header">
+          <span class="badge-pill">Eksplorasi Ilmu & Adab</span>
+          <h2 class="section-title">Portofolio Kitab Akademik</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag"><i class="fa fa-user"></i> Dr. Sufyan Baswedan L.C M.A</span>
+            <h3>Kitab Aqidatuna</h3>
+            <p><b>Ringkasan:</b> Dasar-dasar Aqidah Islam berdasarkan manhaj Ahlussunnah wal Jama'ah.</p>
+            <p><b>Amalan:</b> Meluruskan niat sebelum memulai amalan.</p>
+            <div class="card-actions">
+              <a href="./Aqidatuna.docx" download class="btn-card"><i class="fa fa-download"></i> Unduh</a>
+              <a href="https://drive.google.com/drive/folders/1RoMJ06eWwQvMPLHauQItuSniVKhOxk1X" target="_blank" rel="noopener noreferrer" class="btn-card outline"><i class="fab fa-google-drive"></i> Drive</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag"><i class="fa fa-user"></i> Dr. Sufyan Baswedan L.C M.A</span>
+            <h3>Kitab Nabiyyuna</h3>
+            <p><b>Ringkasan:</b> Sejarah hidup Nabi Muhammad ﷺ secara praktis & ringkas guna membangun kepribadian.</p>
+            <p><b>Amalan:</b> Merenungi kisah Nabi sebagai motivasi harian.</p>
+            <div class="card-actions">
+              <a href="./Nabiyyuna.docx" download class="btn-card"><i class="fa fa-download"></i> Unduh</a>
+             
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag"><i class="fa fa-user"></i> Dr. Sufyan Baswedan L.C M.A</span>
+            <h3>Kitab Fathul Aly</h3>
+            <p><b>Ringkasan:</b> Panduan praktis fikih ibadah berdasarkan mazhab Hanbali dengan sistem tanya jawab.</p>
+            <p><b>Amalan:</b> Memastikan ibadah harian sesuai tata cara syariat.</p>
+            <div class="card-actions">
+              <a href="./Fathul aly.docx" download class="btn-card"><i class="fa fa-download"></i> Unduh</a>
+             
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- IT -->
+      <section id="it" class="section-block reveal">
+        <div class="section-header">
+          <span class="badge-pill">Teknologi & Pengembangan</span>
+          <h2 class="section-title">IT & Web Development</h2>
+        </div>
+
+        <div class="dev-toolbar" aria-label="Filter dan cari proyek IT">
+          <div class="filter-pills" role="group" aria-label="Kategori proyek IT">
+            <button type="button" class="filter-chip active" data-filter="all">Semua</button>
+            <button type="button" class="filter-chip" data-filter="web">Web & UI</button>
+            <button type="button" class="filter-chip" data-filter="tools">Git & CLI</button>
+            <button type="button" class="filter-chip" data-filter="media">Demo Media</button>
+          </div>
+          <label class="search-box">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            <input type="search" id="itSearchInput" placeholder="Cari proyek IT (tekan '/')..." />
+          </label>
+        </div>
+
+        <div class="cards-grid" id="itCardsGrid">
+          <article class="glass-card liquid-surface tilt-3d" data-category="web media">
+            <div class="liquid-specular"></div>
+            <div class="card-img-box">
+              <img src="img/Screenshot 2026-12-11 133926.png" alt="Struktur Web Semantik Tugas SKL 2" loading="lazy" />
+            </div>
+            <span class="card-tag">Tugas SKL 2</span>
+            <h3>Struktur Web Semantik</h3>
+            <p>Membangun struktur halaman yang semantik, interaktif, dan responsif.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-modal-title="TUGAS SKL 2" data-modal-src="img/Screenshot 2026-12-11 133926.png"><i class="fa fa-image"></i> Gambar</button>
+              <button type="button" class="btn-card outline" data-modal-title="TUGAS SKL 2 VIDEO" data-modal-src="jam-video (1).webm"><i class="fa fa-play-circle"></i> Video</button>
+              <a href="https://haniff026.github.io/tugas-skl-2-hsi-bs/" target="_blank" rel="noopener noreferrer" class="btn-card outline"><i class="fa fa-external-link-alt"></i> Link</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d" data-category="tools">
+            <div class="liquid-specular"></div>
+            <div class="card-img-box">
+              <img src="img/Screenshot 2026-12-12 134459.png" alt="Dokumentasi Git dan GitHub" loading="lazy" />
+            </div>
+            <span class="card-tag">Workflow</span>
+            <h3>Git & GitHub</h3>
+            <p>Mengelola riwayat perubahan kode, eksperimen fitur, dan publikasi proyek.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-modal-title="DOKUMENTASI REPOSITORY" data-modal-src="img/Screenshot 2026-12-12 134459.png"><i class="fa fa-image"></i> Screenshot</button>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-card outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d" data-category="web media">
+            <div class="liquid-specular"></div>
+            <div class="card-img-box">
+              <img src="img/Screenshot 2026-12-11 135350.png" alt="Tugas React JS" loading="lazy" />
+            </div>
+            <span class="card-tag">React JS</span>
+            <h3>Tugas React JS</h3>
+            <p>Merancang komponen interaktif bergaya Liquid Glass dengan tema gelap/terang.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-modal-title="TUGAS REACT JS" data-modal-src="img/Screenshot 2026-12-11 135350.png"><i class="fa fa-image"></i> Gambar</button>
+              <button type="button" class="btn-card outline" data-modal-title="VIDEO INTERAKSI UI" data-modal-src="assets/demo-ui.mp4"><i class="fa fa-play-circle"></i> Video</button>
+              <a href="https://viar-catalog.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-card outline">Viar Catalog</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d" data-category="web">
+            <div class="liquid-specular"></div>
+            <div class="card-img-box">
+              <img src="img/Screenshot 2026-12-12 131920.png" alt="Mahir Dev Koding" loading="lazy" />
+            </div>
+            <span class="card-tag">Platform Belajar</span>
+            <h3>Mahir Dev Koding</h3>
+            <p>Pembahasan materi pemrograman modern dan pendalaman praktik web development.</p>
+            <div class="card-actions">
+              <a href="https://mahir.dev/" target="_blank" rel="noopener noreferrer" class="btn-card"><i class="fa fa-external-link-alt"></i> Kunjungi</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d" data-category="web">
+            <div class="liquid-specular"></div>
+            <div class="card-img-box">
+              <img src="img/Screenshot 2026-12-15 210644.png" alt="Proyek voting motor" loading="lazy" />
+            </div>
+            <span class="card-tag">Tugas Bulanan</span>
+            <h3>Voting Motor</h3>
+            <p>Belajar membuat aplikasi web voting motorcycle interaktif.</p>
+            <div class="card-actions">
+              <a href="https://haniff026.github.io/tugas-bulanan/" target="_blank" rel="noopener noreferrer" class="btn-card"><i class="fa fa-external-link-alt"></i> Kunjungi</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d" data-category="tools">
+            <div class="liquid-specular"></div>
+            <div class="card-img-box">
+              <img src="img/Screenshot 2026-06-06 205916.png" alt="Terminal CMD" loading="lazy" />
+            </div>
+            <span class="card-tag">CLI</span>
+            <h3>Terminal CMD</h3>
+            <p>Latihan navigasi, perintah dasar, dan alur kerja menggunakan terminal CMD.</p>
+            <div class="card-actions">
+              <a href="https://jam.dev/c/6ea98fe4-a1da-46ae-91e5-0080e2ea8e35" target="_blank" rel="noopener noreferrer" class="btn-card"><i class="fa fa-external-link-alt"></i> Demo Jam</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d" data-category="web">
+            <div class="liquid-specular"></div>
+            <div class="card-img-box">
+              <img src="img/Screenshot 2026-12-15 133941.png" alt="Kantin HSI BS" loading="lazy" />
+            </div>
+            <span class="card-tag">Web App</span>
+            <h3>Kantin HSI BS</h3>
+            <p>Proyek web Kantin HSI BS menggunakan Tabulator, alert, dan komponen interaktif.</p>
+            <div class="card-actions">
+              <a href="https://haniff026.github.io/kantin-HSI-BS/" target="_blank" rel="noopener noreferrer" class="btn-card"><i class="fa fa-external-link-alt"></i> Kunjungi</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d" data-category="web">
+            <div class="liquid-specular"></div>
+            <div class="card-img-box">
+              <img src="img/Screenshot 2026-12-19 135756.png" alt="Tugas Portofolio Kelas 10" loading="lazy" />
+            </div>
+            <span class="card-tag">Portofolio Kelas 10</span>
+            <h3>Tugas Akhir Semester 10</h3>
+            <p>Tugas portofolio akhir semester kelas 10 dengan integrasi tabel interaktif dan alert.</p>
+            <div class="card-actions">
+              <a href="https://haniff026.github.io/Tugas-portofolio/" target="_blank" rel="noopener noreferrer" class="btn-card"><i class="fa fa-external-link-alt"></i> Kunjungi</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-filter-msg" id="itEmptyMsg" hidden>
+          Tidak ada proyek IT yang cocok dengan filter atau kata kunci tersebut.
+        </p>
+      </section>
+
+      <!-- BAHASA INGGRIS -->
+      <section id="bahasa-inggris" class="section-block reveal">
+        <div class="section-header">
+          <span class="badge-pill">English Portfolio</span>
+          <h2 class="section-title">Kumpulan Tugas Bahasa Inggris</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Vocabulary</span>
+            <h3>Kosakata & Percakapan</h3>
+            <p>Latihan percakapan sehari-hari, pelafalan kosakata, dan kepercayaan diri.</p>
+            <div class="card-actions">
+              <a href="https://www.instagram.com/p/DfUO-OaDYId/?mdxt=MTZvYzdqNTRuNnZlNQ==" target="_blank" rel="noopener noreferrer" class="btn-card"><i class="fab fa-instagram"></i> Lihat Video</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Group Work</span>
+            <h3>Group Speaking & Presentation</h3>
+            <p>Diskusi kelompok, latihan pelafalan, dan presentasi singkat.</p>
+            <div class="card-actions">
+              <a href="https://drive.google.com/file/d/1uLP3AFVy_q7Dh7mFRiSs6v8_A8kDdqXc/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="btn-card"><i class="fa fa-play-circle"></i> Demo Video</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Grammar & Writing</span>
+            <h3>Tenses & Paragraph Writing</h3>
+            <p>Menyusun kalimat efektif, memahami struktur tenses, dan menulis ringkasan.</p>
+            <div class="card-actions">
+              <a href="#kontak" class="btn-card outline"><i class="fa fa-comments"></i> Diskusi</a>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Daily Activity</span>
+            <h3>My Daily Activity</h3>
+            <p>Menceritakan aktivitas harian beserta ungkapan umum bahasa Inggris.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-modal-title="MY DAILY ACTIVITY" data-modal-src="VID_20260828_085608.mp4"><i class="fa fa-play-circle"></i> Video</button>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Creative Poster</span>
+            <h3>Speaking & Poster</h3>
+            <p>Latihan berbicara bahasa Inggris dipadukan dengan desain poster kreatif.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-modal-title="SPEAKING DAN POSTER" data-modal-src="img/poster.jpeg"><i class="fa fa-image"></i> Lihat Poster</button>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Product Project</span>
+            <h3>Making Products in English</h3>
+            <p>Presentasi pembuatan produk berkelompok menggunakan bahasa Inggris.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-modal-title="MAKING PRODUCTS" data-modal-src="VID_20261016_091723 (1) (1).mp4"><i class="fa fa-play"></i> Video</button>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">My Family</span>
+            <h3>My Family</h3>
+            <p>Video perkenalan keluarga menggunakan bahasa Inggris.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-modal-title="MY FAMILY" data-modal-src="VID_20260828_085608.mp4"><i class="fa fa-play"></i> Video</button>
+            </div>
+          </article>
+
+          <article class="glass-card liquid-surface tilt-3d">
+            <div class="liquid-specular"></div>
+            <span class="card-tag">Call Practice</span>
+            <h3>Group Calling via WA</h3>
+            <p>Praktik percakapan langsung melalui panggilan kelompok WhatsApp.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card" data-modal-title="CALLING VIA WA" data-modal-src="VID_20261113_084517.mp4"><i class="fa fa-phone"></i> Video</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- KEBIASAANKU (3D ORBITAL STAGE DENGAN GAMBAR & ANTI-OVERLAP) -->
+      <section class="section-block reveal" id="kebiasaanku">
+        <div class="kebiasaan-wrapper liquid-surface">
+          <div class="liquid-specular"></div>
+          <div class="kebiasaan-info">
+            <span class="badge-pill"><i class="fa fa-atom"></i> Interactive 3D Orbital Stage</span>
+            <h2 class="section-title">Keseharian di Pondok</h2>
+            <p class="hero-desc">
+              Dokumentasi keseharian di Pondok HSI Boarding School — mulai dari belajar IT, foto bareng ustadz, olahraga Ahad pagi, hingga makan bersama.
+            </p>
+
+            <div class="orbital-hud">
+              <div class="orbital-active-badge">
+                <span class="orbital-index" id="orbitalIndex">01 / 04</span>
+                <span class="orbital-active-title" id="orbitalActiveTitle">
+                  Kegiatan membuat portofolio atau proyek IT
+                </span>
+              </div>
+              <div class="orbital-dots" id="orbitalDots">
+                <button type="button" class="orbital-dot active" data-index="0" aria-label="Momen 1"></button>
+                <button type="button" class="orbital-dot" data-index="1" aria-label="Momen 2"></button>
+                <button type="button" class="orbital-dot" data-index="2" aria-label="Momen 3"></button>
+                <button type="button" class="orbital-dot" data-index="3" aria-label="Momen 4"></button>
+              </div>
+            </div>
+
+            <div class="orbit-controls">
+              <button type="button" class="btn-card outline" id="prevOrbit"><i class="fa fa-chevron-left"></i> Prev</button>
+              <button type="button" class="btn-card" id="toggleOrbit"><i class="fa fa-pause"></i> Jeda</button>
+              <button type="button" class="btn-card outline" id="nextOrbit">Next <i class="fa fa-chevron-right"></i></button>
+              <button type="button" class="btn-card outline" id="burstOrbit"><i class="fa fa-bolt"></i> Spin Boost</button>
+            </div>
+          </div>
+
+          <div class="scene-3d" id="scene3d">
+            <div class="carousel-3d" id="carousel3d">
+              <div class="carousel-item active" data-index="0" data-title="Kegiatan membuat portofolio atau proyek IT">
+                <div class="orbit-thumb">
+                  <img
+                    src="img/Screenshot 2026-12-11 133926.png"
+                    alt="Coding dan Portofolio IT"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                  />
+                  <div class="orbit-thumb-fallback" style="display:none;"><i class="fa fa-code"></i></div>
+                </div>
+                <h4>Coding & Portofolio</h4>
+                <p>Membangun proyek web dan latihan JavaScript.</p>
+              </div>
+
+              <div class="carousel-item" data-index="1" data-title="Foto bareng bersama ustadz setiap Jumat pagi">
+                <div class="orbit-thumb">
+                  <img
+                    src="img/IMG-20261206-WA0002.jpg"
+                    alt="Foto bareng ustadz di hari Jumat pagi"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                  />
+                  <div class="orbit-thumb-fallback" style="display:none;"><i class="fa fa-book-open"></i></div>
+                </div>
+                <h4>Foto bareng sama ustadz</h4>
+                <p>Setiap hari Jumat pagi para santri berfoto bareng bersama ustadz masing-masing.</p>
+              </div>
+
+              <div class="carousel-item" data-index="2" data-title="Olahraga di hari Ahad pagi">
+                <div class="orbit-thumb">
+                  <img
+                    src="img/IMG-20261212-WA0004.jpg"
+                    alt="Olahraga di hari Ahad pagi"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                  />
+                  <div class="orbit-thumb-fallback" style="display:none;"><i class="fa fa-running"></i></div>
+                </div>
+                <h4>Olahraga di hari Ahad pagi</h4>
+                <p>Mengasah kebugaran dan menjaga kesehatan.</p>
+              </div>
+
+              <div class="carousel-item" data-index="3" data-title="Makan bersama menjaga silaturahmi">
+                <div class="orbit-thumb">
+                  <img
+                    src="img/IMG-20261101-WA0022.jpg"
+                    alt="Foto makan-makan bareng"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                  />
+                  <div class="orbit-thumb-fallback" style="display:none;"><i class="fa fa-utensils"></i></div>
+                </div>
+                <h4>Makan bersama</h4>
+                <p>Menjaga silaturahmi bersama teman dan kerabat dekat.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- KONTAK -->
+      <section id="kontak" class="section-block reveal">
+        <div class="section-header">
+          <span class="badge-pill">Mari Terhubung</span>
+          <h2 class="section-title">Kontak & Kolaborasi</h2>
+        </div>
+
+        <div class="contact-card liquid-surface tilt-3d">
+          <div class="liquid-specular"></div>
+          <p class="hero-desc">
+            Punya ide proyek web, diskusi belajar, atau masukan untuk portofolio ini? Silakan terhubung melalui GitHub atau salin tautan portofolio.
+          </p>
+          <div class="contact-actions">
+            <a href="https://github.com/haniff026" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <i class="fab fa-github"></i> Kunjungi GitHub
+            </a>
+            <button type="button" class="btn-secondary" id="copyPortfolioBtn">
+              <i class="fa fa-copy"></i> Salin Link Portofolio
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-glass">
+      <p>&copy; 2026 <strong>HNFF</strong> — Portofolio Hanif. Dibuat dengan struktur web semantik.</p>
+    </footer>
+
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+      <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- MODAL LIGHTBOX -->
+    <div class="media-modal" id="mediaModal" role="dialog" aria-modal="true" aria-labelledby="mediaModalTitle" hidden>
+      <div class="media-modal-backdrop" id="mediaModalBackdrop"></div>
+      <div class="media-modal-content liquid-surface">
+        <div class="media-modal-header">
+          <h3 id="mediaModalTitle">Pratinjau Media</h3>
+          <button type="button" class="icon-close-btn" id="mediaModalClose" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="media-modal-body" id="mediaModalBody"></div>
+      </div>
+    </div>
+
+    <!-- COMMAND PALETTE (CTRL+K) -->
+    <div class="cmd-modal" id="cmdModal" role="dialog" aria-modal="true" hidden>
+      <div class="cmd-backdrop" id="cmdBackdrop"></div>
+      <div class="cmd-box">
+        <div class="cmd-input-wrap">
+          <i class="fa fa-search"></i>
+          <input type="text" id="cmdInput" placeholder="Ketik tujuan atau perintah (cth: tema, proyek, kontak)..." />
+          <kbd>ESC</kbd>
+        </div>
+        <ul class="cmd-list" id="cmdList"></ul>
+      </div>
+    </div>
+
+    <!-- TOAST CONTAINER -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
